@@ -6,7 +6,11 @@ Currently testing the Low-Power 240 watt maxxed-out CPU/RAM/SSD Dell Optiplex 90
 * Half normal wattage, half price, low stackable profile, allows for 2 machines, 2 users per seat/cubical/deskspace
 * High Compute per $
 * Performance measurements determined each single system by itself is ready for 2024 
-* Workstations once configured can move about the campus, to another campus, another country. 
+* Workstations once configured can move about the campus, to another campus, another country.
+* Expected decade of consistent platform performance availablity to multiple generations of students
+* Free of License issues
+* Free of Linux and UNIX Policy Guidelines
+* Integrates well with other University UNIX Platforms 
 
 
 Investigation is currently underway for porting Julia Lang with built in distributed computing, over to NetBSD or if not, Distributed JaneStreet/stdlib OCaml, or Distributed Ruby 3.3 + https://github.com/arbox/machine-learning-with-ruby libs
