@@ -9,4 +9,4 @@ Currently testing the Low-Power 240 watt maxxed-out CPU/RAM/SSD Dell Optiplex 90
 * Workstations once configured can move about the campus, to another campus, another country. 
 
 
-Investigation is currently underway for porting Julia Lang with built in distributed computing, over to NetBSD or if not, Distributed JaneStreet/stdlib OCaml, or Distributed Ruby 3.3.
+Investigation is currently underway for porting Julia Lang with built in distributed computing, over to NetBSD or if not, Distributed JaneStreet/stdlib OCaml, or Distributed Ruby 3.3 + https://github.com/arbox/machine-learning-with-ruby libs
