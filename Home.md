@@ -3,7 +3,7 @@ Quadhelion Engineering believes NetBSD 10.0 may be a key milestone in computing 
 Currently testing the Low-Power 240 watt maxxed-out CPU/RAM/SSD Dell Optiplex 9000 series on NetBSD 10 with an ATI/AMD RX550 4GB of different manufacturers as well as testing the recently introduced NetBSD nVidia (nouveau) support with an nVidia T1000 CUDA. 
 
 * Cost of each amdgpu machine is $300
-* Half normal wattage, half price, low stackable profile, allows for 2 machines, 2 users per seat/cubical/deskspace
+* Half normal wattage, half price, low stackable profile, allows for 2 machines 1 user "solo" distributed compute learning lab, or double users 1 per machine/cubical/deskspace (i.e. twice the number of lab seats for power/price)
 * High Compute per $
 * Performance measurements determined each single system by itself is ready for 2024 
 * Workstations once configured can move about the campus, to another campus, another country.
